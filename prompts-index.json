@@ -760,5 +760,11 @@
     "theme": "Study",
     "themeId": "study",
     "path": "prompts/2026-12-29.html"
+  },
+  "2026-12-30": {
+    "title": "Lateral Solution Matrix",
+    "theme": "Brainstorming",
+    "themeId": "brainstorming",
+    "path": "prompts/2026-12-30.html"
   }
 }
