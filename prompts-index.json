@@ -766,5 +766,11 @@
     "theme": "Brainstorming",
     "themeId": "brainstorming",
     "path": "prompts/2026-12-30.html"
+  },
+  "2026-12-31": {
+    "title": "Senior Code Review & Security Auditor",
+    "theme": "Coding",
+    "themeId": "coding",
+    "path": "prompts/2026-12-31.html"
   }
 }
