@@ -772,5 +772,11 @@
     "theme": "Coding",
     "themeId": "coding",
     "path": "prompts/2026-12-31.html"
+  },
+  "2027-01-01": {
+    "title": "Senior Code Reviewer and Security Auditor",
+    "theme": "Coding",
+    "themeId": "coding",
+    "path": "prompts/2027-01-01.html"
   }
 }
