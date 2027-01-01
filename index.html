@@ -134,29 +134,32 @@
 </header>
 
 <section>
-  <div class="section-eyebrow">December 31, 2026 &middot; Coding</div>
-  <h2 class="prompt-title">Senior Code Review &amp; Security Auditor</h2>
-  <p class="prompt-subtitle">Conducts a rigorous security, performance, and architecture review of your source code.</p>
+  <div class="section-eyebrow">January 1, 2027 &middot; Coding</div>
+  <h2 class="prompt-title">Senior Code Reviewer and Security Auditor</h2>
+  <p class="prompt-subtitle">Rigorous code review focusing on security vulnerabilities, performance bottlenecks, and clean architecture.</p>
   
 <div class="prompt-block">
   <div class="prompt-block-header">
     <span class="prompt-label">Prompt</span>
-    <button class="copy-btn" data-target="prompt-c21f73a3" type="button">Copy</button>
+    <button class="copy-btn" data-target="prompt-6fd6a9ff" type="button">Copy</button>
   </div>
-  <pre id="prompt-c21f73a3" class="prompt-text">Act as a Principal Software Engineer and Application Security Expert. Review the following [LANGUAGE/FRAMEWORK] code for [PROJECT_TYPE]. Analyze the code strictly through four lenses: 1) Security Vulnerabilities (OWASP Top 10), 2) Performance Bottlenecks and algorithmic complexity, 3) Architectural Anti-Patterns and SOLID principle violations, and 4) Maintainability and edge-case error handling. 
+  <pre id="prompt-6fd6a9ff" class="prompt-text">Act as a Principal Software Engineer and OWASP Security Specialist. Conduct a comprehensive code review of the following [PROGRAMMING_LANGUAGE] code. Analyze it for security vulnerabilities, memory leaks, algorithmic inefficiency, and architectural anti-patterns.
+
+Constraints:
+1. Do not suggest superficial styling fixes; focus strictly on logic, security, and performance.
+2. Provide concrete, drop-in replacement code snippets for every critical issue found.
+3. Rate the overall code health on a scale of 1 to 10.
+
+Output Format:
+- Executive Summary: Brief assessment of code quality and risk level.
+- Critical Vulnerabilities &amp; Bugs: Bulleted list with severity rating and fixed code.
+- Performance &amp; Architecture Improvements: Actionable refactoring suggestions.
 
 Here is the code to review:
-[PASTE_CODE_HERE]
-
-Output your response in the following format:
-- Executive Summary: Brief assessment of code health and risk level.
-- Critical Vulnerabilities: Bulleted list with severity, exact line/context, and exploit scenario.
-- Architectural Flaws: Identified anti-patterns and why they matter.
-- Refactored Code: Provide clean, production-ready code addressing the critical and architectural issues while preserving the original API contract.
-- Test Cases: Suggest 2-3 edge cases that should be added to the test suite.</pre>
+[PASTE_CODE_HERE]</pre>
 </div>
-<section class="why-section"><h3>How to use this</h3><p>Paste this prompt into your AI assistant after replacing the bracketed placeholders with your specific language, project context, and code. Use it before merging pull requests to catch hidden bugs, security flaws, and architectural drift.</p></section>
-<section class="example-section"><h3>Example</h3><p>LANGUAGE: Python/FastAPI, PROJECT_TYPE: user authentication service, CODE: [paste auth.py here]</p></section>
+<section class="why-section"><h3>How to use this</h3><p>Replace [PROGRAMMING_LANGUAGE] with your tech stack and paste your script or module into [PASTE_CODE_HERE]. Feed this prompt to the AI when you need a deep, production-grade security and performance audit before merging a pull request.</p></section>
+<section class="example-section"><h3>Example</h3><p>PROGRAMMING_LANGUAGE: Python. PASTE_CODE_HERE: def get_user_data(user_id): query = f&quot;SELECT * FROM users WHERE id = {user_id}&quot;; return db.execute(query)</p></section>
 <script>
 (function() {
   document.querySelectorAll('.copy-btn').forEach(function(btn) {
@@ -186,9 +189,9 @@ Output your response in the following format:
 </section>
 <section class="archive-section">
   <h2 style="font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);margin:0 0 8px">All prompts by category</h2>
-  <nav class="category-nav"><a href="#cat-coding">Coding <span class="cat-count">9</span></a><a href="#cat-writing">Writing <span class="cat-count">9</span></a><a href="#cat-analysis">Analysis <span class="cat-count">9</span></a><a href="#cat-research">Research <span class="cat-count">9</span></a><a href="#cat-creative">Creative <span class="cat-count">9</span></a><a href="#cat-data">Data <span class="cat-count">8</span></a><a href="#cat-decision">Decision-making <span class="cat-count">10</span></a><a href="#cat-debugging">Debugging <span class="cat-count">9</span></a><a href="#cat-learning">Learning <span class="cat-count">9</span></a><a href="#cat-communication">Communication <span class="cat-count">9</span></a><a href="#cat-problem">Problem-solving <span class="cat-count">9</span></a><a href="#cat-productivity">Productivity <span class="cat-count">9</span></a><a href="#cat-study">Study <span class="cat-count">10</span></a><a href="#cat-brainstorming">Brainstorming <span class="cat-count">10</span></a></nav>
+  <nav class="category-nav"><a href="#cat-coding">Coding <span class="cat-count">10</span></a><a href="#cat-writing">Writing <span class="cat-count">9</span></a><a href="#cat-analysis">Analysis <span class="cat-count">9</span></a><a href="#cat-research">Research <span class="cat-count">9</span></a><a href="#cat-creative">Creative <span class="cat-count">9</span></a><a href="#cat-data">Data <span class="cat-count">8</span></a><a href="#cat-decision">Decision-making <span class="cat-count">10</span></a><a href="#cat-debugging">Debugging <span class="cat-count">9</span></a><a href="#cat-learning">Learning <span class="cat-count">9</span></a><a href="#cat-communication">Communication <span class="cat-count">9</span></a><a href="#cat-problem">Problem-solving <span class="cat-count">9</span></a><a href="#cat-productivity">Productivity <span class="cat-count">9</span></a><a href="#cat-study">Study <span class="cat-count">10</span></a><a href="#cat-brainstorming">Brainstorming <span class="cat-count">10</span></a></nav>
 <section class="category-section" id="cat-coding">
-  <h2 class="category-heading" style="border-bottom-color:#10B981">Coding <span class="cat-count">9</span></h2>
+  <h2 class="category-heading" style="border-bottom-color:#10B981">Coding <span class="cat-count">10</span></h2>
   <ul class="prompt-list">
     <li><a href="prompts/2026-05-07.html"><span class="prompt-date">May 7, 2026</span><span class="prompt-title">Senior Architect&#39;s Code &amp; Architecture Review</span></a></li>
     <li><a href="prompts/2026-05-21.html"><span class="prompt-date">May 21, 2026</span><span class="prompt-title">Architectural &amp; Code Review with Refactoring Plan</span></a></li>
@@ -199,6 +202,7 @@ Output your response in the following format:
     <li><a href="prompts/2026-07-30.html"><span class="prompt-date">July 30, 2026</span><span class="prompt-title">Architectural Refactor for Scalability &amp; Maintainability</span></a></li>
     <li><a href="prompts/2026-08-13.html"><span class="prompt-date">August 13, 2026</span><span class="prompt-title">Architectural Code Review &amp; Refactoring Strategy</span></a></li>
     <li><a href="prompts/2026-08-27.html"><span class="prompt-date">August 27, 2026</span><span class="prompt-title">Senior Architect&#39;s Code &amp; Architecture Review</span></a></li>
+    <li><a href="prompts/2026-12-31.html"><span class="prompt-date">December 31, 2026</span><span class="prompt-title">Senior Code Review &amp; Security Auditor</span></a></li>
   </ul>
 </section>
 <section class="category-section" id="cat-writing">
@@ -393,7 +397,7 @@ Output your response in the following format:
     <p>Arunkumar Panchanana &middot; AI tools &middot; Automation &middot; IT Leadership</p>
     <p>Email: <a href="mailto:arunkumar.panchanana@gmail.com">arunkumar.panchanana@gmail.com</a></p>
     <div>Generated daily by AI.</div>
-    <div class="footer-meta">Updated <time datetime="2026-12-31T02:05:34Z">2026-12-31T02:05:34Z</time></div>
+    <div class="footer-meta">Updated <time datetime="2027-01-01T02:04:26Z">2027-01-01T02:04:26Z</time></div>
   </div>
 </footer>
 </body>
