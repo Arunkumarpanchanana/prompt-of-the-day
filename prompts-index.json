@@ -778,5 +778,11 @@
     "theme": "Coding",
     "themeId": "coding",
     "path": "prompts/2027-01-01.html"
+  },
+  "2027-01-02": {
+    "title": "Nuance-Driven Content Editor",
+    "theme": "Writing",
+    "themeId": "writing",
+    "path": "prompts/2027-01-02.html"
   }
 }
